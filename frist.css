@@ -1,0 +1,40 @@
+/* General styling */
+* {
+    background-color: blueviolet;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Counter display */
+#countLabel {
+    display: block;
+    font-size: 100px;
+    text-align: center;
+    color: black;
+    margin: 20px 0;
+}
+
+/* Container for buttons */
+#total {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Button styling */
+.button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: medium;
+    color: #fff;
+    background-color: aqua;
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+
+.button:hover {
+    background-color: rgb(0, 221, 255);
+}
